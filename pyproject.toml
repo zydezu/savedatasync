@@ -1,0 +1,10 @@
+[project]
+name = "savedatasync"
+version = "0.1.0"
+description = "A terminal UI for syncing game save files to a GitHub repository"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.uv]
+package = false
